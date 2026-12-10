@@ -1,0 +1,17 @@
+# Model weights (hosted on Hugging Face Hub, not GitHub)
+models/*.pth
+models/*.pt
+models/*.zip
+
+# Secrets and credentials
+.streamlit/secrets.toml
+.env
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local datasets
+data/
+*.csv.gz
